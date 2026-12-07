@@ -212,3 +212,61 @@
 @media (prefers-reduced-motion: reduce) {
   .gallery-slide, .gallery-buttons button { transition: none; }
 }
+
+.project-card { display: flex; flex-direction: column; }
+.project-card .project-copy { flex: 1; align-content: start; }
+.project-gallery {
+  --project-glow: 120 186 255;
+  --project-ink: #d9edff;
+  margin: 0 clamp(12px, 1.6vw, 22px) clamp(12px, 1.6vw, 22px);
+  border-color: rgb(var(--project-glow) / .29);
+  background: #10151c;
+}
+.project-gallery--belleza {
+  --project-glow: 242 129 175;
+  --project-ink: #ffe2ef;
+  background: #19131c;
+}
+.project-gallery h4 .icon, .project-gallery .gallery-count { color: var(--project-ink); }
+.project-gallery .gallery-stage {
+  height: clamp(155px, 23vw, 280px);
+  background: radial-gradient(ellipse at 50% 73%, rgb(var(--project-glow) / .20), transparent 68%), #0d0e15;
+}
+.project-gallery .gallery-stage::before {
+  background:
+    repeating-linear-gradient(90deg, transparent 0 30px, rgb(var(--project-glow) / .22) 30px 31px),
+    repeating-linear-gradient(0deg, transparent 0 30px, rgb(var(--project-glow) / .22) 30px 31px);
+}
+.project-gallery .gallery-stage::after {
+  border-color: rgb(var(--project-glow) / .30);
+  background: radial-gradient(ellipse closest-side, rgb(var(--project-glow) / .39), transparent 82%);
+  box-shadow: 0 0 27px rgb(var(--project-glow) / .22), inset 0 0 16px rgb(var(--project-glow) / .20);
+}
+.project-gallery .gallery-slide img {
+  border-color: rgb(var(--project-glow) / .55);
+  box-shadow: 0 0 24px rgb(var(--project-glow) / .33), 0 14px 22px #080610a6;
+}
+.project-gallery .gallery-buttons button {
+  border-color: rgb(var(--project-glow) / .33);
+  color: var(--project-ink);
+  background: rgb(var(--project-glow) / .10);
+}
+.project-gallery .gallery-buttons button:hover {
+  color: #191624;
+  border-color: var(--project-ink);
+  background: var(--project-ink);
+}
+
+.service-icon {
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid #356456;
+  background: linear-gradient(145deg, #1c443c, #152c28);
+}
+.service a:hover .icon { translate: 1px -1px; }
+
+@media (max-width: 620px) {
+  .project-gallery .gallery-stage { height: clamp(155px, 43vw, 250px); }
+}
