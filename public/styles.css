@@ -236,10 +236,9 @@ h2 { margin-top: 17px; font-size: clamp(2.65rem, 6vw, 5.65rem); font-weight: 700
 
 .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2vw, 28px); }
 .project-card { min-width: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); overflow: hidden; }
-.project-image { margin: 0; position: relative; aspect-ratio: 1.72; background: #161313; overflow: hidden; }
-.project-image img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .35s ease; }
+.project-image { margin: 0; position: relative; aspect-ratio: 2.22; background: #131517; overflow: hidden; }
+.project-image img { width: 100%; height: 100%; object-fit: contain; display: block; transition: transform .35s ease; }
 .project-card:hover img { transform: scale(1.035); }
-.project-image figcaption { position: absolute; right: 12px; bottom: 12px; padding: 3px 8px; border-radius: 4px; color: #eef4f0; background: #111719e8; font-size: .7rem; }
 .project-copy { display: grid; gap: 9px; padding: clamp(17px, 3vw, 30px); }
 .project-copy .eyebrow { font-size: .7rem; }
 .project-copy h3 { font-size: clamp(1.55rem, 3.4vw, 2.65rem); letter-spacing: -.065em; line-height: 1.04; font-weight: 650; }

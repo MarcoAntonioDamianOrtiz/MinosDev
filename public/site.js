@@ -62,7 +62,7 @@ form.addEventListener('submit', async (event) => {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
       body: JSON.stringify(Object.fromEntries(new FormData(form))),
-      signal: AbortSignal.timeout(14_000),
+      signal: AbortSignal.timeout(26_000),
     });
     const result = await response.json();
 

@@ -1,3 +1,5 @@
+import nodemailer from 'nodemailer';
+
 const companyInbox = 'minosdevx64@gmail.com';
 const emailPattern = /^[a-z0-9.!#$%&'*+\/=?^_`{|}~-]+@[a-z0-9](?:[a-z0-9.-]*[a-z0-9])?\.[a-z]{2,63}$/i;
 const services = new Set(['Sitio web', 'Aplicación móvil', 'Sistema de gestión', 'Punto de venta', 'Otro proyecto']);
@@ -63,35 +65,39 @@ export default async function handler(req, res) {
   const extraInboxes = [...new Set((process.env.CONTACT_CC ?? '').split(',').map((email) => email.trim().toLowerCase()))]
     .filter((address) => address !== companyInbox && address.length <= 254 && emailPattern.test(address));
 
-  const payload = {
-    Nombre: name,
-    email,
-    Servicio: service,
-    Mensaje: message,
-    _subject: `Consulta desde MinosDev · ${service}`,
-    _template: 'table',
-  };
-  if (extraInboxes.length) payload._cc = extraInboxes.join(',');
+  const password = process.env.GMAIL_APP_PASSWORD?.replace(/\s/g, '');
+  if (!password) {
+    console.warn('Gmail app password is missing');
+    return reply(req, res, 503, unavailable);
+  }
+
+  const transport = nodemailer.createTransport({
+    host: 'smtp.gmail.com',
+    port: 465,
+    secure: true,
+    auth: { user: companyInbox, pass: password },
+    connectionTimeout: 6_000,
+    greetingTimeout: 5_000,
+    socketTimeout: 11_000,
+  });
 
   try {
-    const response = await fetch(`https://formsubmit.co/ajax/${companyInbox}`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', Accept: 'application/json', Referer: `${origin}/` },
-      body: JSON.stringify(payload),
-      signal: AbortSignal.timeout(8_000),
-      redirect: 'error',
+    const result = await transport.sendMail({
+      from: { name: 'MinosDev web', address: companyInbox },
+      to: companyInbox,
+      cc: extraInboxes,
+      replyTo: email,
+      subject: `Consulta desde MinosDev · ${service}`,
+      text: `Nombre: ${name}\nCorreo: ${email}\nServicio: ${service}\n\n${message}`,
     });
-    const result = await response.json();
-
-    if (!response.ok || ![true, 'true'].includes(result.success) ||
-        /activat|confirm/i.test(String(result.message))) {
-      console.warn('Contact provider did not confirm sending', response.status);
+    if (!result.accepted.some((address) => address.toLowerCase() === companyInbox)) {
+      console.warn('Gmail did not accept the main recipient');
       return reply(req, res, 503, unavailable);
     }
-
+    if (result.rejected.length) console.warn('Gmail rejected additional recipients', result.rejected.length);
     return reply(req, res, 200, accepted);
-  } catch {
-    console.warn('Contact provider request failed');
+  } catch (error) {
+    console.warn('Gmail SMTP request failed', error.code ?? 'UNKNOWN');
     return reply(req, res, 503, unavailable);
   }
 }
