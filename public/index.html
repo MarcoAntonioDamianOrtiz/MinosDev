@@ -13,13 +13,17 @@
   <link rel="icon" href="/assets/minosdev.webp" type="image/webp">
   <link rel="preload" href="/assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/studio.css">
   <script type="module" src="/site.js"></script>
+  <script type="module" src="/portfolio.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenido">Saltar al contenido</a>
   <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
     <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
     <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14m-6-6 6 6 6-6"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
     <symbol id="i-web" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18m-14-2h.01M10 7h.01m0 5-2 2 2 2m4-4 2 2-2 2"/></symbol>
     <symbol id="i-app" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 5h2m-2 13.5h2"/></symbol>
     <symbol id="i-system" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12m4-5 2-2 2 2 2-3"/></symbol>
@@ -39,7 +43,7 @@
         Menú <span aria-hidden="true"></span>
       </button>
       <nav class="navigation" id="navigation" aria-label="Navegación principal">
-        <a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a><a href="#equipo">Equipo</a><a href="#contacto">Contacto</a>
+        <a href="#proyectos">Proyectos</a><a href="#servicios">Servicios</a><a href="#equipo">Equipo</a><a href="#preguntas">Preguntas</a><a href="#ubicacion">Ubicación</a><a href="#contacto">Contacto</a>
       </nav>
       <a class="button button--outline header-cta" href="#contacto">Hablemos <svg class="icon"><use href="#i-up"/></svg></a>
     </div>
@@ -50,10 +54,10 @@
       <div class="hero-copy">
         <p class="eyebrow hero-location"><span class="signal"></span> Apizaco, Tlaxcala · México</p>
         <h1 id="hero-title">Software<br>a tu <em>medida.</em></h1>
-        <p class="hero-description">Diseñamos y desarrollamos tecnología que encaja con la forma en que trabaja tu negocio.</p>
+        <p class="hero-description">Desarrollamos sitios, apps y sistemas que se adaptan a cómo trabaja tu negocio.</p>
         <div class="hero-actions">
           <a class="button button--primary" href="#contacto">Cuéntanos tu proyecto <svg class="icon"><use href="#i-up"/></svg></a>
-          <a class="button button--text" href="#servicios">Ver servicios <svg class="icon"><use href="#i-down"/></svg></a>
+          <a class="button button--text" href="#proyectos">Ver nuestros proyectos <svg class="icon"><use href="#i-down"/></svg></a>
         </div>
       </div>
       <div class="hero-art" role="img" aria-label="Logotipo de MinosDev, un toro formado por circuitos">
@@ -64,6 +68,94 @@
         <div class="hero-logo" aria-hidden="true"></div>
         <span class="art-corner art-corner--top" aria-hidden="true"></span><span class="art-corner art-corner--bottom" aria-hidden="true"></span>
         <span class="art-wordmark" aria-hidden="true">Minos<span class="accent">Dev</span></span>
+      </div>
+    </section>
+
+    <section class="section wrap portfolio" id="proyectos" aria-labelledby="projects-title">
+      <div class="section-heading reveal">
+        <div><p class="eyebrow"><span class="label-line"></span> Portafolio</p><h2 id="projects-title">Proyectos en acción.</h2></div>
+        <p>Tres proyectos para aprender, pedir en línea y operar un negocio.</p>
+      </div>
+      <article class="academix-feature reveal" id="academix" aria-labelledby="academix-title">
+        <header class="case-heading">
+          <div><p class="eyebrow">Educación en línea</p><h3 id="academix-title">Academix</h3></div>
+          <p>Plataforma de cursos en web y Android. Explora el catálogo, consulta el contenido de un curso y encuentra tu próxima ruta de aprendizaje.</p>
+        </header>
+        <div class="case-galleries">
+          <section class="gallery gallery--web" data-gallery aria-roledescription="carrusel" aria-labelledby="academy-web">
+            <h4 id="academy-web"><svg class="icon" aria-hidden="true"><use href="#i-web"/></svg> Academix web</h4>
+            <div class="gallery-stage">
+              <figure class="gallery-slide is-current">
+                <img src="/assets/academix/web-inicio.webp" alt="Portada de Academix web con el acceso al catálogo de cursos" width="1120" height="516" loading="lazy">
+                <figcaption>Inicio</figcaption>
+              </figure>
+              <figure class="gallery-slide" aria-hidden="true">
+                <img src="/assets/academix/web-catalogo.webp" alt="Buscador y filtros por categoría del catálogo de Academix" width="1120" height="516" loading="lazy">
+                <figcaption>Filtros del catálogo</figcaption>
+              </figure>
+              <figure class="gallery-slide" aria-hidden="true">
+                <img src="/assets/academix/web-lista.webp" alt="Tarjetas de cursos de bases de datos, ofimática y desarrollo de software" width="1120" height="516" loading="lazy">
+                <figcaption>Catálogo de cursos</figcaption>
+              </figure>
+              <figure class="gallery-slide" aria-hidden="true">
+                <img src="/assets/academix/web-curso.webp" alt="Ficha del curso de bases de datos y su video introductorio" width="1120" height="516" loading="lazy">
+                <figcaption>Ficha de un curso</figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls" hidden>
+              <div class="gallery-info"><span class="gallery-label">Inicio</span><span class="gallery-count" aria-hidden="true">1 / 4</span></div>
+              <div class="gallery-buttons">
+                <button type="button" data-step="-1" aria-label="Captura anterior de Academix web"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+                <button type="button" data-step="1" aria-label="Captura siguiente de Academix web"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+              </div>
+            </div>
+            <span class="visually-hidden" data-gallery-announcement aria-live="polite"></span>
+          </section>
+          <section class="gallery gallery--mobile" data-gallery aria-roledescription="carrusel" aria-labelledby="academy-mobile">
+            <h4 id="academy-mobile"><svg class="icon" aria-hidden="true"><use href="#i-app"/></svg> Academix Android</h4>
+            <div class="gallery-stage">
+              <figure class="gallery-slide is-current">
+                <img src="/assets/academix/android-inicio.webp" alt="Portada de Academix en Android con acceso al catálogo" width="540" height="1120" loading="lazy">
+                <figcaption>Inicio</figcaption>
+              </figure>
+              <figure class="gallery-slide" aria-hidden="true">
+                <img src="/assets/academix/android-certificados.webp" alt="Pantalla de verificación de certificados de Academix para Android" width="540" height="1120" loading="lazy">
+                <figcaption>Verificar certificado</figcaption>
+              </figure>
+              <figure class="gallery-slide" aria-hidden="true">
+                <img src="/assets/academix/android-acceso.webp" alt="Pantalla de inicio de sesión de Academix en Android" width="540" height="1120" loading="lazy">
+                <figcaption>Inicio de sesión</figcaption>
+              </figure>
+            </div>
+            <div class="gallery-controls" hidden>
+              <div class="gallery-info"><span class="gallery-label">Inicio</span><span class="gallery-count" aria-hidden="true">1 / 3</span></div>
+              <div class="gallery-buttons">
+                <button type="button" data-step="-1" aria-label="Captura anterior de Academix Android"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button>
+                <button type="button" data-step="1" aria-label="Captura siguiente de Academix Android"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+              </div>
+            </div>
+            <span class="visually-hidden" data-gallery-announcement aria-live="polite"></span>
+          </section>
+        </div>
+      </article>
+
+      <div class="project-grid reveal">
+        <article class="project-card">
+          <figure class="project-image"><img src="/assets/cafeteria.webp" alt="Pantalla de inicio de sesión del sistema de cafetería" loading="lazy" width="480" height="208"></figure>
+          <div class="project-copy">
+            <p class="eyebrow">Gastronomía · Pedidos a domicilio</p>
+            <h3>Sistema de cafetería</h3>
+            <p>Aplicación para hacer pedidos a domicilio y panel administrativo para que la cafetería gestione productos, inventario, pedidos y ventas.</p>
+          </div>
+        </article>
+        <article class="project-card">
+          <figure class="project-image"><img src="/assets/belleza.webp" alt="Tablero del sistema de Belleza con indicadores en cero y sin registros" loading="lazy" width="1917" height="871"></figure>
+          <div class="project-copy">
+            <p class="eyebrow">Belleza · Punto de venta</p>
+            <h3>Sistema de ventas e inventario</h3>
+            <p>Punto de venta para registrar ventas, consultar existencias y llevar el control de la operación diaria de un negocio de belleza.</p>
+          </div>
+        </article>
       </div>
     </section>
 
@@ -98,30 +190,6 @@
       </div>
     </section>
 
-    <section class="section wrap portfolio" id="proyectos" aria-labelledby="projects-title">
-      <div class="section-heading reveal">
-        <div><p class="eyebrow"><span class="label-line"></span> Portafolio</p><h2 id="projects-title">Proyectos realizados.</h2></div>
-      </div>
-      <div class="project-grid reveal">
-        <article class="project-card">
-          <figure class="project-image"><img src="/assets/cafeteria.webp" alt="Pantalla de inicio de sesión del sistema de cafetería" loading="lazy" width="480" height="208"></figure>
-          <div class="project-copy">
-            <p class="eyebrow">Gastronomía</p>
-            <h3>Sistema de cafetería</h3>
-            <p>Panel administrativo para gestionar productos, pedidos e inventario y consultar reportes de ventas.</p>
-          </div>
-        </article>
-        <article class="project-card">
-          <figure class="project-image"><img src="/assets/belleza.webp" alt="Tablero del sistema de Belleza con indicadores en cero y sin registros" loading="lazy" width="1917" height="871"></figure>
-          <div class="project-copy">
-            <p class="eyebrow">Belleza</p>
-            <h3>Solución para el sector de belleza</h3>
-            <p>Proyecto de software a medida para un negocio del sector de belleza.</p>
-          </div>
-        </article>
-      </div>
-    </section>
-
     <section class="section wrap team" id="equipo" aria-labelledby="team-title">
       <div class="section-heading reveal">
         <div><p class="eyebrow"><span class="label-line"></span> Nuestro equipo</p><h2 id="team-title">Somos MinosDev.</h2></div>
@@ -131,6 +199,35 @@
         <article class="person"><span class="monogram" aria-hidden="true">MA</span><h3>Marco Antonio<br>Damian Ortiz</h3></article>
         <article class="person"><span class="monogram" aria-hidden="true">SA</span><h3>Santiago<br>Alameda Sanchez</h3></article>
         <article class="person"><span class="monogram" aria-hidden="true">AC</span><h3>Antony<br>de la Cruz Ramos</h3></article>
+      </div>
+    </section>
+
+    <section class="section faq" id="preguntas" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="reveal">
+          <p class="eyebrow"><span class="label-line"></span> Preguntas frecuentes</p>
+          <h2 id="faq-title">Antes de<br>empezar.</h2>
+          <a class="faq-link" href="#contacto">Cuéntanos tu idea <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+        </div>
+        <div class="faq-list reveal">
+          <details><summary>¿Qué tipo de proyectos desarrollan?</summary><p>Sitios web, aplicaciones móviles, sistemas de gestión y puntos de venta. También podemos combinar una app para tus clientes con un panel para tu negocio.</p></details>
+          <details><summary>¿Cómo puedo solicitar una cotización?</summary><p>Escríbenos por WhatsApp o correo y dinos qué quieres resolver, quiénes usarán el sistema y si tienes una fecha en mente. Con eso podemos conversar sobre el alcance del proyecto.</p></details>
+          <details><summary>¿Cuánto tarda el desarrollo?</summary><p>Depende de las funciones, las integraciones y el estado del proyecto. Definimos el calendario cuando acordamos qué debe incluir la primera versión.</p></details>
+          <details><summary>¿Pueden trabajar sobre un sistema existente?</summary><p>Podemos revisar lo que ya tienes para identificar qué conviene conservar y qué tendríamos que ajustar para añadir las funciones que necesitas.</p></details>
+          <details><summary>¿Atienden proyectos fuera de Apizaco?</summary><p>Sí. Estamos en Apizaco, Tlaxcala, y también podemos reunirnos y trabajar a distancia.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap location" id="ubicacion" aria-labelledby="location-title">
+      <div class="location-copy reveal">
+        <p class="eyebrow"><span class="label-line"></span> Nuestra ubicación</p>
+        <h2 id="location-title">Apizaco,<br>Tlaxcala.</h2>
+        <p>Desde Apizaco desarrollamos sitios web, aplicaciones y sistemas de gestión.</p>
+        <a class="button button--outline" href="https://www.openstreetmap.org/?mlat=19.4167&amp;mlon=-98.1333#map=14/19.4167/-98.1333">Ver Apizaco en el mapa <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
+      </div>
+      <div class="location-map reveal">
+        <iframe title="Mapa de Apizaco, Tlaxcala, México" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-98.1663%2C19.3967%2C-98.1003%2C19.4367&amp;layer=mapnik&amp;marker=19.4167%2C-98.1333" referrerpolicy="strict-origin-when-cross-origin" width="680" height="360"></iframe>
       </div>
     </section>
 
@@ -175,7 +272,7 @@
   <footer class="site-footer">
     <div class="wrap footer-inner">
       <a class="brand" href="#inicio" aria-label="MinosDev, volver al inicio"><span class="brand-icon" aria-hidden="true"></span><span>Minos<span class="accent">Dev</span></span></a>
-      <span class="footer-location"><svg class="icon"><use href="#i-pin"/></svg> Apizaco, Tlaxcala, México</span>
+      <a class="footer-location" href="#ubicacion"><svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg> Apizaco, Tlaxcala, México</a>
       <a class="footer-facebook" href="https://www.facebook.com/profile.php?id=61597494172437"><svg class="icon"><use href="#i-facebook"/></svg> Facebook <svg class="icon"><use href="#i-up"/></svg></a>
     </div>
   </footer>
