@@ -4,7 +4,7 @@ Sitio de MinosDev, equipo de desarrollo de software a medida en Apizaco, Tlaxcal
 
 ## Desarrollo
 
-Ejecuta `npm ci` y `npm run build` con Node.js 24. La compilación genera `dist` con el CSS incluido en el HTML y las imágenes adaptables. Para revisar el resultado, ejecuta `python -m http.server 3000 --directory dist` y abre `http://localhost:3000`. Con el CLI de Vercel, ejecuta `vercel dev` para probar también el endpoint.
+Ejecuta `npm ci` y `npm run build` con Node.js 24. La compilación genera `dist` con el CSS y el JavaScript incluidos en el HTML y las imágenes adaptables. Para revisar el resultado, ejecuta `python -m http.server 3000 --directory dist` y abre `http://localhost:3000`. Con el CLI de Vercel, ejecuta `vercel dev` para probar también el endpoint.
 
 ## Formulario
 

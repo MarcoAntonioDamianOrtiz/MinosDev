@@ -55,4 +55,13 @@ html = html.replace(
   /<link rel="stylesheet" href="\/styles\.css">\s*<link rel="stylesheet" href="\/studio\.css">/,
   () => `<style>\n${styles}\n${studio}</style>`,
 );
+// Keep each small module isolated and avoid two requests on the single-page site.
+for (const file of ['site.js', 'portfolio.js']) {
+  const script = await readFile(join(source, file), 'utf8');
+  html = html.replace(
+    `<script type="module" src="/${file}"></script>`,
+    () => `<script type="module">\n${script.replace(/<\/script/gi, '<\\/script')}</script>`,
+  );
+}
+
 await writeFile(join(output, 'index.html'), html);
