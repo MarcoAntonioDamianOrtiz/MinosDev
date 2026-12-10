@@ -4,7 +4,7 @@ Sitio de MinosDev, equipo de desarrollo de software a medida en Apizaco, Tlaxcal
 
 ## Desarrollo
 
-Para revisar el diseño sin la función de correo, ejecuta `python -m http.server 3000 --directory public`. Con el CLI de Vercel, ejecuta `vercel dev` para probar también el endpoint. Abre `http://localhost:3000`.
+Ejecuta `npm ci` y `npm run build` con Node.js 24. La compilación genera `dist` con el CSS incluido en el HTML y las imágenes adaptables. Para revisar el resultado, ejecuta `python -m http.server 3000 --directory dist` y abre `http://localhost:3000`. Con el CLI de Vercel, ejecuta `vercel dev` para probar también el endpoint.
 
 ## Formulario
 

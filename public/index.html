@@ -7,13 +7,54 @@
   <meta name="description" content="MinosDev desarrolla software a medida en Apizaco, Tlaxcala. Sitios web, aplicaciones móviles, sistemas de gestión y puntos de venta.">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="es_MX">
-  <meta property="og:title" content="MinosDev | Software a medida en Tlaxcala">
+  <meta property="og:title" content="Desarrollo de software en Apizaco, Tlaxcala | MinosDev">
   <meta property="og:description" content="Creamos sitios web, aplicaciones móviles, sistemas de gestión y puntos de venta para tu negocio.">
-  <title>MinosDev | Software a medida en Tlaxcala</title>
+  <meta property="og:url" content="https://minosdev.vercel.app/">
+  <meta property="og:image" content="https://minosdev.vercel.app/assets/minosdev.webp">
+  <meta property="og:image:width" content="1063">
+  <meta property="og:image:height" content="591">
+  <meta property="og:image:alt" content="Logotipo de MinosDev, un toro formado por circuitos">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Desarrollo de software en Apizaco, Tlaxcala | MinosDev</title>
+  <link rel="canonical" href="https://minosdev.vercel.app/">
   <link rel="icon" href="/assets/minosdev.webp" type="image/webp">
   <link rel="preload" href="/assets/space-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="/assets/manrope.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="/styles.css">
   <link rel="stylesheet" href="/studio.css">
+  <noscript>
+    <style>@media (max-width: 730px) { .header-inner .menu-toggle { display: none; } .menu-toggle[aria-expanded="false"] + .navigation { display: flex; } }</style>
+  </noscript>
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://minosdev.vercel.app/#organizacion",
+          "name": "MinosDev",
+          "url": "https://minosdev.vercel.app/",
+          "logo": "https://minosdev.vercel.app/assets/minosdev.webp",
+          "description": "Equipo de desarrollo de software a medida, sitios web y aplicaciones móviles en Apizaco, Tlaxcala.",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Apizaco",
+            "addressRegion": "Tlaxcala",
+            "addressCountry": "MX"
+          },
+          "sameAs": ["https://www.facebook.com/profile.php?id=61597494172437"]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://minosdev.vercel.app/#sitio",
+          "name": "MinosDev",
+          "url": "https://minosdev.vercel.app/",
+          "inLanguage": "es-MX",
+          "publisher": { "@id": "https://minosdev.vercel.app/#organizacion" }
+        }
+      ]
+    }
+  </script>
   <script type="module" src="/site.js"></script>
   <script type="module" src="/portfolio.js"></script>
 </head>
@@ -39,7 +80,7 @@
       <a class="brand" href="#inicio" aria-label="MinosDev, inicio">
         <span class="brand-icon" aria-hidden="true"></span><span>Minos<span class="accent">Dev</span></span>
       </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation" hidden>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navigation">
         Menú <span aria-hidden="true"></span>
       </button>
       <nav class="navigation" id="navigation" aria-label="Navegación principal">
@@ -61,7 +102,9 @@
         </div>
       </div>
       <div class="hero-art" role="img" aria-label="Logotipo de MinosDev, un toro formado por circuitos">
-        <div class="hero-texture" aria-hidden="true"></div>
+        <div class="hero-texture" aria-hidden="true">
+          <img src="/assets/circuitry.webp" alt="" width="1260" height="840" loading="eager" fetchpriority="high" data-image="hero" sizes="(max-width: 730px) 89vw, (max-width: 1456px) 46vw, 670px">
+        </div>
         <div class="orbit orbit--outer" aria-hidden="true"></div>
         <div class="orbit orbit--inner" aria-hidden="true"></div>
         <div class="orbit-sweep" aria-hidden="true"></div>
@@ -86,19 +129,19 @@
             <h4 id="academy-web"><svg class="icon" aria-hidden="true"><use href="#i-web"/></svg> Academix web</h4>
             <div class="gallery-stage">
               <figure class="gallery-slide is-current">
-                <img src="/assets/academix/web-inicio.webp" alt="Portada de Academix web con el acceso al catálogo de cursos" width="1120" height="516" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 730px) 67vw, (max-width: 1456px) 42vw, 610px" src="/assets/academix/web-inicio.webp" alt="Portada de Academix web con el acceso al catálogo de cursos" width="1120" height="516" loading="lazy">
                 <figcaption>Inicio</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/academix/web-catalogo.webp" alt="Buscador y filtros por categoría del catálogo de Academix" width="1120" height="516" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 730px) 67vw, (max-width: 1456px) 42vw, 610px" src="/assets/academix/web-catalogo.webp" alt="Buscador y filtros por categoría del catálogo de Academix" width="1120" height="516" loading="lazy">
                 <figcaption>Filtros del catálogo</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/academix/web-lista.webp" alt="Tarjetas de cursos de bases de datos, ofimática y desarrollo de software" width="1120" height="516" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 730px) 67vw, (max-width: 1456px) 42vw, 610px" src="/assets/academix/web-lista.webp" alt="Tarjetas de cursos de bases de datos, ofimática y desarrollo de software" width="1120" height="516" loading="lazy">
                 <figcaption>Catálogo de cursos</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/academix/web-curso.webp" alt="Ficha del curso de bases de datos y su video introductorio" width="1120" height="516" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 730px) 67vw, (max-width: 1456px) 42vw, 610px" src="/assets/academix/web-curso.webp" alt="Ficha del curso de bases de datos y su video introductorio" width="1120" height="516" loading="lazy">
                 <figcaption>Ficha de un curso</figcaption>
               </figure>
             </div>
@@ -115,15 +158,15 @@
             <h4 id="academy-mobile"><svg class="icon" aria-hidden="true"><use href="#i-app"/></svg> Academix Android</h4>
             <div class="gallery-stage">
               <figure class="gallery-slide is-current">
-                <img src="/assets/academix/android-inicio.webp" alt="Portada de Academix en Android con acceso al catálogo" width="540" height="1120" loading="lazy">
+                <img data-image="mobile" sizes="auto, (max-width: 730px) 130px, 140px" src="/assets/academix/android-inicio.webp" alt="Portada de Academix en Android con acceso al catálogo" width="540" height="1120" loading="lazy">
                 <figcaption>Inicio</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/academix/android-certificados.webp" alt="Pantalla de verificación de certificados de Academix para Android" width="540" height="1120" loading="lazy">
+                <img data-image="mobile" sizes="auto, (max-width: 730px) 130px, 140px" src="/assets/academix/android-certificados.webp" alt="Pantalla de verificación de certificados de Academix para Android" width="540" height="1120" loading="lazy">
                 <figcaption>Verificar certificado</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/academix/android-acceso.webp" alt="Pantalla de inicio de sesión de Academix en Android" width="540" height="1120" loading="lazy">
+                <img data-image="mobile" sizes="auto, (max-width: 730px) 130px, 140px" src="/assets/academix/android-acceso.webp" alt="Pantalla de inicio de sesión de Academix en Android" width="540" height="1120" loading="lazy">
                 <figcaption>Inicio de sesión</figcaption>
               </figure>
             </div>
@@ -150,15 +193,15 @@
             <h4 id="cafeteria-gallery"><svg class="icon" aria-hidden="true"><use href="#i-system"/></svg> Capturas de demostración</h4>
             <div class="gallery-stage">
               <figure class="gallery-slide is-current">
-                <img src="/assets/demos/cafeteria-inicio.webp" alt="Panel de cafetería con indicadores y pedidos ficticios" width="1440" height="650" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/demos/cafeteria-inicio.webp" alt="Panel de cafetería con indicadores y pedidos ficticios" width="1440" height="650" loading="lazy">
                 <figcaption>Resumen</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/demos/cafeteria-pedidos.webp" alt="Pedidos ficticios a domicilio y para recoger, con estados de entrega" width="1440" height="647" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/demos/cafeteria-pedidos.webp" alt="Pedidos ficticios a domicilio y para recoger, con estados de entrega" width="1440" height="647" loading="lazy">
                 <figcaption>Pedidos</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/demos/cafeteria-ajustes.webp" alt="Configuración de horarios y entregas con datos de ejemplo" width="1440" height="649" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/demos/cafeteria-ajustes.webp" alt="Configuración de horarios y entregas con datos de ejemplo" width="1440" height="649" loading="lazy">
                 <figcaption>Ajustes</figcaption>
               </figure>
             </div>
@@ -182,23 +225,23 @@
             <h4 id="belleza-gallery"><svg class="icon" aria-hidden="true"><use href="#i-pos"/></svg> Módulos de Belleza</h4>
             <div class="gallery-stage">
               <figure class="gallery-slide is-current">
-                <img src="/assets/belleza.webp" alt="Tablero de Belleza con indicadores en cero y sin registros" width="1917" height="871" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/belleza.webp" alt="Tablero de Belleza con indicadores en cero y sin registros" width="1917" height="871" loading="lazy">
                 <figcaption>Resumen</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/demos/belleza-ventas.webp" alt="Módulo de ventas con carrito vacío y total de cero pesos" width="1440" height="664" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/demos/belleza-ventas.webp" alt="Módulo de ventas con carrito vacío y total de cero pesos" width="1440" height="664" loading="lazy">
                 <figcaption>Ventas</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/demos/belleza-inventario.webp" alt="Módulo de inventario sin artículos ni unidades en existencia" width="1440" height="654" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/demos/belleza-inventario.webp" alt="Módulo de inventario sin artículos ni unidades en existencia" width="1440" height="654" loading="lazy">
                 <figcaption>Inventario</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/demos/belleza-productos.webp" alt="Gestión de productos sin artículos registrados" width="1440" height="648" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/demos/belleza-productos.webp" alt="Gestión de productos sin artículos registrados" width="1440" height="648" loading="lazy">
                 <figcaption>Productos</figcaption>
               </figure>
               <figure class="gallery-slide" aria-hidden="true">
-                <img src="/assets/demos/belleza-reportes.webp" alt="Módulo de reportes sin registros y con ventas en cero" width="1440" height="652" loading="lazy">
+                <img data-image="gallery" sizes="auto, (max-width: 620px) 71vw, (max-width: 1456px) 37vw, 510px" src="/assets/demos/belleza-reportes.webp" alt="Módulo de reportes sin registros y con ventas en cero" width="1440" height="652" loading="lazy">
                 <figcaption>Reportes</figcaption>
               </figure>
             </div>
@@ -283,7 +326,15 @@
         <a class="button button--outline" href="https://www.openstreetmap.org/?mlat=19.4167&amp;mlon=-98.1333#map=14/19.4167/-98.1333">Ver Apizaco en el mapa <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
       </div>
       <div class="location-map reveal">
-        <iframe title="Mapa de Apizaco, Tlaxcala, México" loading="lazy" src="https://www.openstreetmap.org/export/embed.html?bbox=-98.1663%2C19.3967%2C-98.1003%2C19.4367&amp;layer=mapnik&amp;marker=19.4167%2C-98.1333" referrerpolicy="strict-origin-when-cross-origin" width="680" height="360"></iframe>
+        <div class="map-preview">
+          <img src="/assets/apizaco-mapa.webp" alt="Mapa del centro de Apizaco, Tlaxcala" width="640" height="384" loading="lazy" data-image="map" sizes="auto, (max-width: 730px) 89vw, (max-width: 1456px) 51vw, 730px">
+          <svg class="icon map-marker" aria-hidden="true"><use href="#i-pin"/></svg>
+          <button type="button" class="button button--primary map-open" hidden>Abrir mapa interactivo</button>
+          <a class="map-credit" href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a>
+        </div>
+        <template>
+          <iframe title="Mapa de Apizaco, Tlaxcala, México" src="https://www.openstreetmap.org/export/embed.html?bbox=-98.1663%2C19.3967%2C-98.1003%2C19.4367&amp;layer=mapnik&amp;marker=19.4167%2C-98.1333" referrerpolicy="strict-origin-when-cross-origin" width="680" height="360"></iframe>
+        </template>
       </div>
     </section>
 

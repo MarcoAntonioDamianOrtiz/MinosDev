@@ -8,5 +8,11 @@
   },
   "dependencies": {
     "nodemailer": "10.6.4"
+  },
+  "devDependencies": {
+    "sharp": "0.35.6"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs"
   }
 }

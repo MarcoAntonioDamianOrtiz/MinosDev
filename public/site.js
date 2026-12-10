@@ -4,11 +4,8 @@ const mobile = window.matchMedia('(max-width: 730px)');
 
 function setMenu(open) {
   menu.setAttribute('aria-expanded', String(open));
-  navigation.hidden = mobile.matches && !open;
 }
 
-menu.hidden = false;
-setMenu(false);
 mobile.addEventListener('change', () => setMenu(false));
 menu.addEventListener('click', () => setMenu(menu.getAttribute('aria-expanded') === 'false'));
 navigation.addEventListener('click', (event) => {
@@ -43,6 +40,15 @@ if ('IntersectionObserver' in window) {
   }, { threshold: 0.14 });
   document.querySelectorAll('.reveal').forEach((element) => observer.observe(element));
 }
+
+const map = document.querySelector('.location-map');
+const mapOpen = map.querySelector('.map-open');
+mapOpen.hidden = false;
+mapOpen.addEventListener('click', () => {
+  const frame = map.querySelector('template').content.firstElementChild.cloneNode();
+  map.querySelector('.map-preview').replaceWith(frame);
+  frame.focus({ preventScroll: true });
+});
 
 const form = document.querySelector('.contact-form');
 const status = form.querySelector('.form-status');
